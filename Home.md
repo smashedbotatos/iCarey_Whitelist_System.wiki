@@ -26,5 +26,6 @@ Before reporting a bug or issue, make sure it is related to the iCarey Whitelist
 
 If you are unsure, use our Discord and ask. 🐛 
 
-1) :octocat: GitHub
+#### 1) :octocat: GitHub
+
 Bugs and issues should be reported on the Issues tab in Github. 
