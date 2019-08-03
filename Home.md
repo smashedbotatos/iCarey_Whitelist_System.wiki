@@ -20,3 +20,11 @@ If you would like some support you can seek help in the following places. (in or
 #### 2) :speech_balloon: Discord
 You can join the iCarey Testing and Support Discord by using the link below.
 [iCarey Testing and Support Discord](https://discord.gg/9sFXgve)
+
+### I have a bug or issue.
+Before reporting a bug or issue, make sure it is related to the iCarey Whitelist System.
+
+If you are unsure, use our Discord and ask. 🐛 
+
+1) :octocat: GitHub
+Bugs and issues should be reported on the Issues tab in Github. 
