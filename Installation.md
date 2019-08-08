@@ -33,3 +33,11 @@
       1b. `sudo chown g+w -R /var/www/img/skins` <br>
 4. Edit the config `includes/config.ini.php`
 5. Browse to the website and login using the credentials `demo@icarey.net` password `testme19`
+#### MinecraftStats script Installation (For stats/awards on the site)
+1. From the release `iCarey_Whitelist_System_*.zip`, upload the `bin` folder to your minecraft users home directory. <br>
+   a. This location for me is `/home/smashedbotatos` so full path to `bin` is `/home/smashedbotatos/bin` <br>
+2. Create a cron job for the script to update the stats to the website. (This must be done as the user that owns the minecraft process) <br>
+   a. `crontab -e` <br>
+   b. Add the line `*/5 * * * * python3 /home/smashedbotatos/bin/mcstats/update.py -s /your/minecraft/server/folder/ -d /var/www/html/data --inactive-days 30` <br>
+3. After 5 minutes. Browse to your website and check for user data on the hall of fame page. <br>
+    a. If your server has no user data, because nobody has logged in yet. It will be empty. 
