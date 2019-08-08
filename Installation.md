@@ -31,7 +31,7 @@
       2a. Replace `/var/www/html` with your webroot directory. <br>
    b. Give write access to the `img/skins` folder. <br>
       1b. `sudo chown g+w -R /var/www/img/skins` <br>
-4. Edit the config `includes/config.ini.php`
+4. Edit the config `includes/config.ini.php` [Web Config Breakdown](https://github.com/smashedbotatos/iCarey_Whitelist_System/wiki/Website-Configuration)
 5. Browse to the website and login using the credentials `demo@icarey.net` password `testme19`
 #### MinecraftStats script Installation (For stats/awards on the site)
 1. From the release `iCarey_Whitelist_System_*.zip`, upload the `bin` folder to your minecraft users home directory. <br>
